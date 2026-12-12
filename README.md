@@ -23,6 +23,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Secrets scanning & management
 
+- [1Password](https://1password.com) - Hosted password manager with secrets management for teams and developers.
+- [Bitwarden](https://bitwarden.com) - Open-source password and secrets manager, available hosted or self-hosted.
+- [detect-secrets](https://github.com/Yelp/detect-secrets) - Runs locally to detect and prevent secrets from being committed to code.
+- [Doppler](https://www.doppler.com) - Hosted secrets manager that syncs secrets across environments and cloud providers.
+- [GitGuardian](https://www.gitguardian.com) - Detects secrets in code and CI, available as SaaS or self-hosted.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) - Runs locally to find hardcoded secrets in git repositories and files.
+- [HashiCorp Vault](https://developer.hashicorp.com/vault) - Stores secrets and controls access to them, self-hosted or as a managed service.
+- [Infisical](https://infisical.com) - Open-source platform for secrets, certificates, and machine access, hosted or self-hosted.
+- [SOPS](https://github.com/getsops/sops) - Encrypts values in YAML, JSON, ENV, and INI files using KMS, age, or PGP.
+- [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Finds leaked credentials locally and can verify them against the provider's API.
+
 ## Dependencies & vulnerability scanning
 
 ## Code scanning (SAST)
