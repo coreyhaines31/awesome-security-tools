@@ -73,6 +73,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Identity, auth & access
 
+- [authentik](https://goauthentik.io) - Open-source, self-hosted identity provider for SSO and application access.
+- [Clerk](https://clerk.com) - Hosted authentication and user management with prebuilt UI for web and mobile apps.
+- [Cloudflare One](https://www.cloudflare.com/sase/) - Hosted zero trust access and network security platform with a free plan.
+- [Keycloak](https://www.keycloak.org) - Open-source, self-hosted identity and access management with single sign-on.
+- [Ory](https://www.ory.com) - API-first identity and access management, available as a cloud service or self-hosted.
+- [Passkeys.dev](https://passkeys.dev) - Developer documentation and tools for implementing passkeys.
+- [Tailscale](https://tailscale.com) - Identity-based private network access between devices, servers, and cloud resources.
+- [Teleport](https://goteleport.com) - Identity-based access to servers, databases, and Kubernetes for people and machines.
+- [WorkOS](https://workos.com) - Hosted APIs for adding SSO, directory sync, and audit logs to your app.
+- [Yubico](https://www.yubico.com) - Maker of YubiKey hardware security keys for two-factor authentication.
+
 ## Cloud & infrastructure
 
 ## CI/CD & GitHub Actions security
