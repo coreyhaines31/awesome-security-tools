@@ -111,6 +111,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## AI agent, MCP & LLM security
 
+- [Garak](https://github.com/NVIDIA/garak) - Open-source scanner that probes LLMs for weaknesses such as prompt injection and jailbreaks.
+- [Lakera](https://www.lakera.ai) - Hosted API that screens LLM inputs and outputs for prompt attacks, with a free tier.
+- [LLM Guard](https://github.com/protectai/llm-guard) - Open-source scanners that sanitize and check LLM prompts and responses locally.
+- [Model Context Protocol Security Project](https://github.com/ModelContextProtocol-Security) - Cloud Security Alliance project publishing MCP security guidance, audit tools, and vulnerability data.
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Open-source library for adding programmable safety and security controls to LLM apps.
+- [OWASP GenAI Security Project](https://genai.owasp.org) - Free OWASP guidance and resources for securing generative AI and LLM applications.
+- [promptfoo](https://www.promptfoo.dev) - Open-source CLI for testing and red teaming LLM apps, which runs locally.
+- [PyRIT](https://github.com/Azure/PyRIT) - Open-source Python framework from Microsoft for identifying risks in generative AI systems.
+- [skills.sh](https://www.skills.sh) - Directory of AI agent skills that shows third-party security audit results per skill.
+- [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Scans installed MCP servers and agent skills for prompt injection via Snyk's API.
+
 ## Compliance & trust (SOC 2, ISO)
 
 ## Endpoint, email & phishing
