@@ -86,6 +86,16 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Cloud & infrastructure
 
+- [Checkov](https://www.checkov.io) - Scans infrastructure as code, container images, and open-source packages for misconfigurations.
+- [CrowdSec](https://www.crowdsec.net) - Open-source security engine that blocks malicious IPs using log analysis and shared blocklists.
+- [Fail2ban](https://github.com/fail2ban/fail2ban) - Daemon that bans hosts causing repeated authentication failures, based on log files.
+- [Falco](https://falco.org) - Detects unexpected behavior in hosts, containers, and Kubernetes at runtime using rules.
+- [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks a Kubernetes deployment against the CIS Kubernetes Benchmark.
+- [Kubescape](https://kubescape.io) - Open-source platform that scans Kubernetes clusters and manifests for security issues.
+- [Lynis](https://cisofy.com/lynis/) - Open-source security auditing and hardening tool for Linux, macOS, and Unix systems.
+- [Prowler](https://github.com/prowler-cloud/prowler) - Open-source security and compliance checks for AWS, Azure, GCP, Kubernetes, and more.
+- [Steampipe](https://steampipe.io) - Queries cloud services, code, and logs with SQL, with open-source security benchmarks.
+
 ## CI/CD & GitHub Actions security
 
 ## AI agent, MCP & LLM security
