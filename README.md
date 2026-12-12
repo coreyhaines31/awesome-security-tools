@@ -111,7 +111,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 ## AI agent, MCP & LLM security
 
 - [Garak](https://github.com/NVIDIA/garak) - Open-source scanner that probes LLMs for weaknesses such as prompt injection and jailbreaks.
-- [Lakera](https://www.lakera.ai) - Hosted API that screens LLM inputs and outputs for prompt attacks, with a free tier.
+- [Lakera](https://www.lakera.ai) - Hosted API screening LLM inputs and outputs for prompt attacks, with a free tier.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Open-source scanners that sanitize and check LLM prompts and responses locally.
 - [Model Context Protocol Security Project](https://github.com/ModelContextProtocol-Security) - Cloud Security Alliance project publishing MCP security guidance, audit tools, and vulnerability data.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Open-source library for adding programmable safety and security controls to LLM apps.
@@ -157,7 +157,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) - NIST guidance for understanding and managing cybersecurity risk.
 - [OWASP ASVS](https://asvs.owasp.org) - Framework of security requirements for designing, building, and testing web applications.
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org) - Concise guides on specific application security topics.
-- [OWASP Top 10](https://owasp.org/projects/top-ten) - Awareness document on the most critical web application security risks.
+- [OWASP Top 10](https://owasp.org/projects/top-ten) - Awareness document listing the top security risks to web applications.
 
 ## Disclosure
 
