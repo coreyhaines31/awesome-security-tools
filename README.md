@@ -49,6 +49,15 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Code scanning (SAST)
 
+- [Bandit](https://github.com/PyCQA/bandit) - Finds common security issues in Python code.
+- [Bearer](https://github.com/Bearer/bearer) - Static analysis tool that finds and prioritizes security and privacy risks in code.
+- [Brakeman](https://brakemanscanner.org) - Static analysis security scanner for Ruby on Rails applications.
+- [CodeQL](https://codeql.github.com) - Query-based code analysis engine behind GitHub code scanning, free for open source.
+- [gosec](https://github.com/securego/gosec) - Inspects Go source code for security problems.
+- [Opengrep](https://github.com/opengrep/opengrep) - Open-source static analysis engine that finds security issues in code.
+- [Semgrep](https://semgrep.dev) - Scans source code with SAST, dependency, and secrets checks, with an open-source CLI.
+- [SonarQube](https://www.sonarsource.com/products/sonarqube/) - Automates code quality and security reviews, self-hosted or as a cloud service.
+
 ## Web app testing & external scanning
 
 ## Identity, auth & access
