@@ -36,6 +36,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Dependencies & vulnerability scanning
 
+- [Dependabot](https://github.com/dependabot/dependabot-core) - Opens pull requests to update vulnerable or outdated dependencies, built into GitHub.
+- [Dependency-Track](https://dependencytrack.org) - Self-hosted OWASP platform that analyzes SBOMs for vulnerable components and policy violations.
+- [Grype](https://github.com/anchore/grype) - Runs locally to scan container images and filesystems for known vulnerabilities.
+- [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks open-source projects against security practices and scores each check.
+- [OSV-Scanner](https://github.com/google/osv-scanner) - Scans project dependencies for known vulnerabilities using data from OSV.dev.
+- [Renovate](https://github.com/renovatebot/renovate) - Opens pull requests to keep dependencies updated across many package managers.
+- [Snyk](https://snyk.io) - Hosted platform that scans code, dependencies, containers, and AI agents for security issues.
+- [Socket](https://socket.dev) - Hosted service that flags supply-chain risks in JavaScript, Python, and Go dependencies.
+- [Syft](https://github.com/anchore/syft) - CLI tool and library that generates SBOMs from container images and filesystems.
+- [Trivy](https://github.com/aquasecurity/trivy) - Scans containers, Kubernetes, repos, and clouds for vulnerabilities, misconfigurations, and secrets.
+
 ## Code scanning (SAST)
 
 ## Web app testing & external scanning
