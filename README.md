@@ -19,7 +19,6 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 - [Monitoring, detection & incident response](#monitoring-detection--incident-response)
 - [Checklists & references](#checklists--references)
 - [Disclosure](#disclosure)
-- [Contributing](#contributing)
 
 ## Secrets scanning & management
 
@@ -28,7 +27,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 - [detect-secrets](https://github.com/Yelp/detect-secrets) - Runs locally to detect and prevent secrets from being committed to code.
 - [Doppler](https://www.doppler.com) - Hosted secrets manager that syncs secrets across environments and cloud providers.
 - [GitGuardian](https://www.gitguardian.com) - Detects secrets in code and CI, available as SaaS or self-hosted.
-- [Gitleaks](https://github.com/gitleaks/gitleaks) - Runs locally to find hardcoded secrets in git repositories and files.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) - Runs locally to find hardcoded secrets in Git repositories and files.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) - Stores secrets and controls access to them, self-hosted or as a managed service.
 - [Infisical](https://infisical.com) - Open-source platform for secrets, certificates, and machine access, hosted or self-hosted.
 - [SOPS](https://github.com/getsops/sops) - Encrypts values in YAML, JSON, ENV, and INI files using KMS, age, or PGP.
