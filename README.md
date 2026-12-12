@@ -140,6 +140,16 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Monitoring, detection & incident response
 
+- [Better Stack](https://betterstack.com) - Hosted uptime monitoring, incident management, on-call, status pages, and logs.
+- [Canarytokens](https://canarytokens.org) - Free tripwire tokens that alert you when someone accesses them.
+- [Cloudflare WAF](https://www.cloudflare.com/products/waf/) - Hosted web application firewall that filters traffic at Cloudflare's edge.
+- [Security Onion](https://securityonionsolutions.com) - Free and open platform for threat hunting, network security monitoring, and log management.
+- [Sentry](https://sentry.io) - Hosted error tracking and performance monitoring, with a self-hosted option.
+- [Suricata](https://suricata.io) - Open-source network intrusion detection, prevention, and security monitoring engine.
+- [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted uptime monitoring tool.
+- [Velociraptor](https://github.com/Velocidex/velociraptor) - Endpoint visibility and collection tool that queries host state with VQL.
+- [Wazuh](https://wazuh.com) - Free, open-source XDR and SIEM platform for endpoints and cloud workloads.
+
 ## Checklists & references
 
 ## Disclosure
