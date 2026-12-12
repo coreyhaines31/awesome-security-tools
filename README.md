@@ -98,6 +98,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## CI/CD & GitHub Actions security
 
+- [actionlint](https://github.com/rhysd/actionlint) - Static checker for GitHub Actions workflow files.
+- [Allstar](https://github.com/ossf/allstar) - GitHub App that sets and enforces security policies across repositories.
+- [Chainguard](https://www.chainguard.dev) - Hardened container images, language dependencies, and CI/CD actions, free to start.
+- [GitHub artifact attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations) - Records signed build provenance for artifacts built in GitHub Actions, verifiable by consumers.
+- [pinact](https://github.com/suzuki-shunsuke/pinact) - CLI that pins versions of GitHub Actions and reusable workflows in workflow files.
+- [poutine](https://github.com/boostsecurityio/poutine) - Supply-chain vulnerability scanner for CI/CD build pipelines.
+- [Sigstore](https://www.sigstore.dev) - Open-source tools and public services for signing and verifying software artifacts.
+- [SLSA](https://slsa.dev) - Framework of standards and controls to prevent tampering in software supply chains.
+- [StepSecurity Harden-Runner](https://github.com/step-security/harden-runner) - Agent that monitors network, file, and process activity on GitHub Actions runners.
+- [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis tool that finds security issues in GitHub Actions workflows.
+
 ## AI agent, MCP & LLM security
 
 ## Compliance & trust (SOC 2, ISO)
