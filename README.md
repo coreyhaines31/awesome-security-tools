@@ -152,6 +152,14 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Checklists & references
 
+- [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) - Consensus configuration guides for hardening operating systems, cloud services, and software.
+- [CISA Cyber Essentials](https://www.cisa.gov/resources-tools/resources/cyber-essentials) - Guide for small business leaders on where to start with cybersecurity practices.
+- [MITRE ATT&CK](https://attack.mitre.org) - Public knowledge base of adversary tactics and techniques from real-world observations.
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) - NIST guidance for understanding and managing cybersecurity risk.
+- [OWASP ASVS](https://asvs.owasp.org) - Framework of security requirements for designing, building, and testing web applications.
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org) - Concise guides on specific application security topics.
+- [OWASP Top 10](https://owasp.org/projects/top-ten) - Awareness document on the most critical web application security risks.
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement within each category is alphabetical.
