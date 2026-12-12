@@ -129,6 +129,15 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Endpoint, email & phishing
 
+- [dmarcian](https://dmarcian.com) - Hosted DMARC management for monitoring and enforcing email authentication on your domains.
+- [Fleet](https://fleetdm.com) - Open-source device management, patching, and vulnerability reporting, cloud or self-hosted.
+- [Have I Been Pwned](https://haveibeenpwned.com) - Searches breached records and alerts you when your email or domain appears.
+- [Little Snitch](https://www.obdev.at/products/littlesnitch/) - Network monitor and application firewall for macOS that controls outgoing connections.
+- [MXToolbox](https://mxtoolbox.com) - Online DNS and email checks for MX records, blacklists, and mail server configuration.
+- [osquery](https://osquery.io) - Exposes operating system state as SQL tables for instrumentation and monitoring.
+- [Proton](https://proton.me) - Encrypted email, VPN, cloud storage, and password manager, with a free account.
+- [Santa](https://github.com/northpolesec/santa) - Binary and file access authorization system for macOS.
+
 ## Monitoring, detection & incident response
 
 ## Checklists & references
