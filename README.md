@@ -60,6 +60,17 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Web app testing & external scanning
 
+- [Burp Suite](https://portswigger.net/burp) - Proxy-based toolkit for testing web apps you own, with a free Community Edition.
+- [HoneyWarden](https://honeywarden.com) - Hosted service that scans your site from outside and monitors dependencies (by Corey).
+- [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Hosted test of a site's HTTP security headers, such as CSP and HSTS.
+- [Nikto](https://github.com/sullo/nikto) - Web server scanner that checks your own servers for risky files and outdated software.
+- [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner for testing your own apps, APIs, and infrastructure.
+- [SecurityHeaders](https://securityheaders.com) - Hosted check that grades a site's HTTP response security headers.
+- [SSL Labs](https://www.ssllabs.com/ssltest/) - Hosted test of the TLS configuration of public web servers, from Qualys.
+- [Strix](https://github.com/usestrix/strix) - Open-source AI pentesting agents for apps you own; runs locally with your LLM key.
+- [testssl.sh](https://testssl.sh) - Command-line tool that checks a server's TLS/SSL configuration and ciphers.
+- [ZAP](https://www.zaproxy.org) - Open-source web app scanner and proxy for testing apps you own.
+
 ## Identity, auth & access
 
 ## Cloud & infrastructure
