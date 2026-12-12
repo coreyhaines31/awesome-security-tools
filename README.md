@@ -124,6 +124,9 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Compliance & trust (SOC 2, ISO)
 
+- [Comp AI](https://github.com/trycompai/comp) - Open-source, self-hostable compliance platform for SOC 2, ISO 27001, HIPAA, and GDPR.
+- [Probo](https://github.com/getprobo/probo) - Open-source compliance tooling for SOC 2, GDPR, and ISO 27001.
+
 ## Endpoint, email & phishing
 
 ## Monitoring, detection & incident response
