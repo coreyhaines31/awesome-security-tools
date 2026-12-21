@@ -60,6 +60,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 ## Web app testing & external scanning
 
 - [Burp Suite](https://portswigger.net/burp) - Proxy-based toolkit for testing web apps you own, with a free Community Edition.
+- [HackerMe](https://hackerme.ai/) - Hosted external website security scanner with a free plan; explains findings in plain language.
 - [HoneyWarden](https://honeywarden.com) - Hosted service that scans your site from outside and monitors dependencies (by Corey).
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Hosted test of a site's HTTP security headers, such as CSP and HSTS.
 - [Nikto](https://github.com/sullo/nikto) - Web server scanner that checks your own servers for risky files and outdated software.
