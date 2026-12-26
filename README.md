@@ -59,6 +59,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 ## Web app testing & external scanning
 
+- [Barrion](https://barrion.io) - Hosted agentic pentests for web apps and APIs you own, on demand or scheduled.
 - [Burp Suite](https://portswigger.net/burp) - Proxy-based toolkit for testing web apps you own, with a free Community Edition.
 - [HoneyWarden](https://honeywarden.com) - Hosted service that scans your site from outside and monitors dependencies (by Corey).
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Hosted test of a site's HTTP security headers, such as CSP and HSTS.
