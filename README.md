@@ -120,6 +120,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 - [PyRIT](https://github.com/Azure/PyRIT) - Open-source Python framework from Microsoft for identifying risks in generative AI systems.
 - [skills.sh](https://www.skills.sh) - Directory of AI agent skills that shows third-party security audit results per skill.
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) - Scans installed MCP servers and agent skills for prompt injection via Snyk's API.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Open-source CLI and MCP server that runs locally to scan for committed secrets and intercept destructive agent commands.
 
 ## Compliance & trust (SOC 2, ISO)
 
