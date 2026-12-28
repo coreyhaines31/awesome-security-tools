@@ -36,6 +36,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 ## Dependencies & vulnerability scanning
 
 - [Dependabot](https://github.com/dependabot/dependabot-core) - Opens pull requests to update vulnerable or outdated dependencies, built into GitHub.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Runs locally to trace vulnerable dependency copies back to the direct dependency you control.
 - [Dependency-Track](https://dependencytrack.org) - Self-hosted OWASP platform that analyzes SBOMs for vulnerable components and policy violations.
 - [Grype](https://github.com/anchore/grype) - Runs locally to scan container images and filesystems for known vulnerabilities.
 - [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks open-source projects against security practices and scores each check.
