@@ -61,6 +61,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 
 - [Burp Suite](https://portswigger.net/burp) - Proxy-based toolkit for testing web apps you own, with a free Community Edition.
 - [HoneyWarden](https://honeywarden.com) - Hosted service that scans your site from outside and monitors dependencies (by Corey).
+- [Horizon Domain Security Check](https://horizon.r00t.store/check) - Hosted passive scan of email auth, HTTPS headers, and stack.
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Hosted test of a site's HTTP security headers, such as CSP and HSTS.
 - [Nikto](https://github.com/sullo/nikto) - Web server scanner that checks your own servers for risky files and outdated software.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner for testing your own apps, APIs, and infrastructure.
