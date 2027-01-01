@@ -38,6 +38,7 @@ This list covers secrets, dependencies, code scanning, cloud, CI/CD, identity, a
 - [Dependabot](https://github.com/dependabot/dependabot-core) - Opens pull requests to update vulnerable or outdated dependencies, built into GitHub.
 - [Dependency-Track](https://dependencytrack.org) - Self-hosted OWASP platform that analyzes SBOMs for vulnerable components and policy violations.
 - [Grype](https://github.com/anchore/grype) - Runs locally to scan container images and filesystems for known vulnerabilities.
+- [Molosk](https://molosk.com) - Scores dependencies locally and in GitHub PRs; code stays local, free account available.
 - [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks open-source projects against security practices and scores each check.
 - [OSV-Scanner](https://github.com/google/osv-scanner) - Scans project dependencies for known vulnerabilities using data from OSV.dev.
 - [Renovate](https://github.com/renovatebot/renovate) - Opens pull requests to keep dependencies updated across many package managers.
